@@ -8,7 +8,7 @@ La idea es simple: poner los datos frente a frente y abrir debate. ¿Es el jugad
 
 Newcastle 24/25 vs Liverpool 26/27, con datos por 90 minutos.
 
-![Comparativa de Alexander Isak](comparativa_isak_v2.png)
+![Comparativa de Alexander Isak](comparativa_isak.png)
 
 Resultado: 13 métricas a 1 a favor de su etapa en Newcastle.
 
