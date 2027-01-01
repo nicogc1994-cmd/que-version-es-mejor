@@ -96,11 +96,11 @@ FONDO_DER = (52, 12, 18)                    # Mitad derecha
 # en negrita automáticamente, igual que cualquier cifra, salvo el
 # 90 de "por 90 minutos", que se deja normal a propósito.
 VEREDICTO = [
-    "EL GOL. Llega a las mismas ocasiones que en Newcastle: 0,66 xG por 90 minutos en las dos versiones, e incluso tira más. Pero marca la mitad: de 0,68 a 0,33 goles por 90 minutos, un -51%, y falla más grandes ocasiones que antes. Su confianza para definir no es la misma.",
-    "LA CREACIÓN. Participa mucho menos en el juego: de 36,8 a 26,5 toques por 90 minutos. Los pases clave caen casi a la mitad, las grandes ocasiones creadas se desploman un -81% y suma 0 asistencias. En Newcastle era parte del juego y alimentaba a sus compañeros; en Liverpool es solo el final de la jugada. Esto puede verse afectado por el rol que le pide su entrenador.",
-    "EL CONTEXTO. Es el mismo jugador, pero parecen dos personas distintas. Y eso dice mucho de todo lo que no vemos desde fuera: el entrenador, el entorno, la confianza y el encaje en el vestuario pueden pesar tanto como la calidad del propio delantero.",
+    "Marca menos: de 0,53 a 0,32 goles por 90 minutos, pero su xG sube de 0,32 a 0,46. En el Brentford tuvo una sobreproducción goleadora, metía más de lo que generaba, y en el United es al revés, falla más del doble de grandes ocasiones. La generación y las oportunidades siguen ahí, solo falta materializarlas.",
+    "Es menos protagonista: de 50,5 a 43,6 toques por 90 minutos, y baja en duelos ganados y duelos aéreos. Sin balón se ve menos sacrificado que en el Brentford y arriesga menos: sus regates caen de 1,37 a 0,77, casi a la mitad, y su % de pase sube del 73,9% al 82,3%. Juega más seguro.",
+    "Si miramos fríamente los números, hay grandes diferencias entre ambas temporadas y el rating cae de 7,47 a 6,83. Pero la generación de juego sigue ahí, por lo que si vuelve a materializar lo que genera, la versión del United puede acercarse mucho a la del Brentford.",
 ]
-GANADOR_TEXTO = "EL ISAK DEL NEWCASTLE FUE SUPERIOR"
+GANADOR_TEXTO = "EL MBEUMO DEL BRENTFORD FUE SUPERIOR"
 
 BASE_DIR = Path(__file__).parent
 FONTS_DIR = BASE_DIR / "fonts"
