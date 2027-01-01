@@ -72,7 +72,7 @@ TOURNAMENT_NAME = "Premier League"  # Debe coincidir con Sofascore
 SEASON_ACTUAL = "26/27"             # Temporada de la derecha
 SEASON_ANTERIOR = "23/24"           # Temporada de la izquierda
 LABEL_ACTUAL = "ASTON VILLA 26/27"    # Pastilla superior derecha
-LABEL_ANTERIOR = "CHELSEA 24/25"  # Pastilla superior izquierda
+LABEL_ANTERIOR = "CHELSEA 23/24"  # Pastilla superior izquierda
 SLUG = "jackson"                       # Para nombrar los archivos
 
 # Colores de cada versión. Cada equipo necesita cuatro tonos:
