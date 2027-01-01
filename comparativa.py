@@ -66,14 +66,14 @@ from playwright.sync_api import sync_playwright
 #    "Anterior" es la versión de la izquierda y "actual" la de
 #    la derecha, en las dos imágenes.
 # ============================================================
-PLAYER_NAME = "NICOLAS JACKSON"      # Nombre tal como se dibuja
-PLAYER_SEARCH = "Nicolas Jackson"    # Nombre para buscar en Sofascore
+PLAYER_NAME = "BRYAN MBEUMO"      # Nombre tal como se dibuja
+PLAYER_SEARCH = "Bryan Mbeumo"    # Nombre para buscar en Sofascore
 TOURNAMENT_NAME = "Premier League"  # Debe coincidir con Sofascore
 SEASON_ACTUAL = "26/27"             # Temporada de la derecha
-SEASON_ANTERIOR = "23/24"           # Temporada de la izquierda
-LABEL_ACTUAL = "ASTON VILLA 26/27"    # Pastilla superior derecha
-LABEL_ANTERIOR = "CHELSEA 23/24"  # Pastilla superior izquierda
-SLUG = "jackson"                       # Para nombrar los archivos
+SEASON_ANTERIOR = "24/25"           # Temporada de la izquierda
+LABEL_ACTUAL = "MANCHESTER UNITED 26/27"    # Pastilla superior derecha
+LABEL_ANTERIOR = "BRENTFORD 24/25"  # Pastilla superior izquierda
+SLUG = "mbeumo"                       # Para nombrar los archivos
 
 # Colores de cada versión. Cada equipo necesita cuatro tonos:
 # el vivo (barra y número cuando gana), el apagado (cuando pierde),
