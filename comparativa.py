@@ -66,14 +66,14 @@ from playwright.sync_api import sync_playwright
 #    "Anterior" es la versión de la izquierda y "actual" la de
 #    la derecha, en las dos imágenes.
 # ============================================================
-PLAYER_NAME = "BRYAN MBEUMO"      # Nombre tal como se dibuja
-PLAYER_SEARCH = "Bryan Mbeumo"    # Nombre para buscar en Sofascore
+PLAYER_NAME = "FLORIAN WIRTZ"      # Nombre tal como se dibuja
+PLAYER_SEARCH = "Florian Wirtz"    # Nombre para buscar en Sofascore
 TOURNAMENT_NAME = "Premier League"  # Debe coincidir con Sofascore
 SEASON_ACTUAL = "26/27"             # Temporada de la derecha
-SEASON_ANTERIOR = "24/25"           # Temporada de la izquierda
-LABEL_ACTUAL = "MANCHESTER UNITED 26/27"    # Pastilla superior derecha
-LABEL_ANTERIOR = "BRENTFORD 24/25"  # Pastilla superior izquierda
-SLUG = "mbeumo"                       # Para nombrar los archivos
+SEASON_ANTERIOR = "25/26"           # Temporada de la izquierda
+LABEL_ACTUAL = "LIVERPOOL 26/27"    # Pastilla superior derecha
+LABEL_ANTERIOR = "LIVERPOOL 25/26"  # Pastilla superior izquierda
+SLUG = "wirtz"                       # Para nombrar los archivos
 
 # Colores de cada versión. Cada equipo necesita cuatro tonos:
 # el vivo (barra y número cuando gana), el apagado (cuando pierde),
@@ -96,11 +96,11 @@ FONDO_DER = (52, 12, 18)                    # Mitad derecha
 # en negrita automáticamente, igual que cualquier cifra, salvo el
 # 90 de "por 90 minutos", que se deja normal a propósito.
 VEREDICTO = [
-    "Marca menos: de 0,53 a 0,32 goles por 90 minutos, pero su xG sube de 0,32 a 0,46. En el Brentford tuvo una sobreproducción goleadora, metía más de lo que generaba, y en el United es al revés, falla más del doble de grandes ocasiones. La generación y las oportunidades siguen ahí, solo falta materializarlas.",
-    "Es menos protagonista: de 50,5 a 43,6 toques por 90 minutos, y baja en duelos ganados y duelos aéreos. Sin balón se ve menos sacrificado que en el Brentford y arriesga menos: sus regates caen de 1,37 a 0,77, casi a la mitad, y su % de pase sube del 73,9% al 82,3%. Juega más seguro.",
-    "Si miramos fríamente los números, hay grandes diferencias entre ambas temporadas y el rating cae de 7,47 a 6,83. Pero la generación de juego sigue ahí, por lo que si vuelve a materializar lo que genera, la versión del United puede acercarse mucho a la del Brentford.",
+    "Marca más y se atreve más: pasa de 0,19 a 0,25 goles por 90 minutos con el mismo xG, 0,26, sus tiros suben de 1,92 a 2,70 y falla menos de la mitad de ocasiones claras, de 0,30 a 0,13. Se le ve con más confianza y determinación, lejos del jugador intrascendente que era muchas veces la temporada pasada.",
+    "El salto grande está en la creación: pases clave de 2,30 a 3,57 por 90 y grandes ocasiones generadas de 0,19 a 0,88. Las asistencias se disparan de 0,11 a 0,50, aunque ojo, su xA solo sube de 0,19 a 0,29, así que parte es mérito de quien remata. A cambio regatea algo menos y su % de pase baja del 84,5% al 82,9%: arriesga más en el último pase.",
+    "Participa más, 73,3 toques por 90 frente a 70,7, y sin balón compite mejor, con más duelos ganados, 4,45 frente a 3,73. El rating sube de 6,85 a 7,37: este Wirtz ya se parece al que compró el Liverpool procedente del Leverkusen y es una pieza clave en el esquema de Iraola.",
 ]
-GANADOR_TEXTO = "EL MBEUMO DEL BRENTFORD FUE SUPERIOR"
+GANADOR_TEXTO = "EL WIRTZ DE ESTA TEMPORADA ES MUY SUPERIOR"
 
 BASE_DIR = Path(__file__).parent
 FONTS_DIR = BASE_DIR / "fonts"
